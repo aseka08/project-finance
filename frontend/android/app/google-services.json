@@ -1,13 +1,13 @@
 {
   "project_info": {
-    "project_number": "325854827017",
-    "project_id": "aifb-3326b",
-    "storage_bucket": "aifb-3326b.firebasestorage.app"
+    "project_number": "585691929673",
+    "project_id": "aeka-64727",
+    "storage_bucket": "aeka-64727.firebasestorage.app"
   },
   "client": [
     {
       "client_info": {
-        "mobilesdk_app_id": "1:325854827017:android:0795f7affd62ff27171ed8",
+        "mobilesdk_app_id": "1:585691929673:android:99ab6a956c090d4a3a7398",
         "android_client_info": {
           "package_name": "com.example.aifb"
         }
@@ -15,7 +15,7 @@
       "oauth_client": [],
       "api_key": [
         {
-          "current_key": "AIzaSyCP4wLbN9XYNwTq1CZ3YbW1A_8KdZNc_Wg"
+          "current_key": "AIzaSyCAqEfrkQ2zrYw_OzPhy0etdpL5U2kl4I8"
         }
       ],
       "services": {
